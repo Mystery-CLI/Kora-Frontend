@@ -440,6 +440,10 @@
     "hint": {
       "minRemaining": "الحد الأدنى: ${min} · الطاقة المتبقية: ${remaining}"
     },
+    "fundingSlider": {
+      "label": "شريط تمرير مبلغ التمويل",
+      "rangeHint": "الحد الأدنى {min} · الخطوة {step}"
+    },
     "ipfsLoadingPreview": "جارٍ تحميل معاينة المستند…",
     "ipfsRetry": "إعادة المحاولة",
     "ipfsOpenInNewTab": "افتح في تبويب جديد",

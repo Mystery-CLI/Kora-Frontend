@@ -442,6 +442,10 @@
     "hint": {
       "minRemaining": "Mín: ${min} · Capacidade Restante: ${remaining}"
     },
+    "fundingSlider": {
+      "label": "Controle deslizante do valor do financiamento",
+      "rangeHint": "Mín {min} · Passo {step}"
+    },
     "ipfsLoadingPreview": "Carregando prévia do documento…",
     "ipfsRetry": "Tentar novamente",
     "ipfsOpenInNewTab": "Abrir em nova aba",

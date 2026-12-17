@@ -449,6 +449,10 @@
     },
     "hint": {
       "minRemaining": "Min: ${min} · Remaining Capacity: ${remaining}"
+    },
+    "fundingSlider": {
+      "label": "Funding amount slider",
+      "rangeHint": "Min {min} · Step {step}"
     }
   },
   "createInvoice": {
